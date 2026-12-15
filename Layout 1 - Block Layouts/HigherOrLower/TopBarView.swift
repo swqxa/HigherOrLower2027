@@ -14,10 +14,24 @@ struct TopBarView: View {
     var body: some View {
         VStack {
 
-            // Build the screen here.
-            Text("Challenge 5")
+            // The title and the score, pushed apart.
+            HStack {
+                Text("Higher or Lower")
+                    .font(.title2)
+                Spacer()
+                Text("Score: 0")
+                    .font(.title2)
+            }
+
+            // Pushes the row up and the button down.
+            Spacer()
+
+            Button("New Game") {
+                // Nothing happens yet.
+            }
 
         }
+        .padding()
         .frame(width: 400, height: 300)
     }
 }
