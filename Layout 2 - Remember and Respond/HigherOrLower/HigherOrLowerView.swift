@@ -36,7 +36,7 @@ struct HigherOrLowerView: View {
             Spacer()
 
             // The card showing now.
-            Text("\(game.cards[game.position])")
+            Text("\(game.currentCard)")
                 .font(.system(size: 80))
                 .foregroundStyle(Color.black)
                 .frame(width: 120, height: 180)
@@ -74,7 +74,7 @@ struct HigherOrLowerView: View {
     func guessHigher() {
         let nextCard: Int = game.cards[game.position + 1]
         // Add one to the score if the guess was right.
-        if nextCard > game.cards[game.position] {
+        if nextCard > game.currentCard {
             game.score += 1
             game.message = "Right! The next card is \(nextCard)."
         } else {
@@ -90,7 +90,7 @@ struct HigherOrLowerView: View {
     func guessLower() {
         let nextCard: Int = game.cards[game.position + 1]
         // Add one to the score if the guess was right.
-        if nextCard < game.cards[game.position] {
+        if nextCard < game.currentCard {
             game.score += 1
             game.message = "Right! The next card is \(nextCard)."
         } else {
