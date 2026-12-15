@@ -12,12 +12,21 @@ struct RulesView: View {
     // MARK: - Computed properties
 
     var body: some View {
-        VStack {
+        VStack(alignment: .leading, spacing: 12) {
 
-            // Build the screen here.
-            Text("Extension")
+            Text("How to play")
+                .font(.title)
+
+            Text("1. One card is face up.")
+            Text("2. Guess: is the next card higher or lower?")
+            Text("3. A right guess scores one point.")
+            Text("4. The game ends at the last card.")
+
+            // Pushes everything above it to the top.
+            Spacer()
 
         }
+        .padding()
         .frame(width: 400, height: 300)
     }
 }
